@@ -10,13 +10,13 @@
 
 # Member
 
-* 박성현 : FE, BE [Github](https://github.com/scars97)
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/scars97) 박성현 : FE, BE 
 
-* 이승훈 : FE, BE [Github](https://github.com/1eeseunghun)
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/1eeseunghun) 이승훈 : FE, BE 
 
-* 한소현 : FE, BE [Github](https://github.com/sohyunHAN)
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/sohyunHAN) 한소현 : FE, BE 
 
-* **조대광 (조장)** : PM, FE, BE [Github](https://github.com/Daegwang-Cho)
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/Daegwang-Cho) **조대광 (조장) : PM, FE, BE**
 
 # ERD
 ![KakaoTalk_20230323_175516202](https://user-images.githubusercontent.com/121784780/227152029-101d7056-bf40-42f9-b840-41fd3baae708.png)
