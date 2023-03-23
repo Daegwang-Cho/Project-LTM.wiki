@@ -6,7 +6,7 @@
   </summary>
   <ul>
    <li>팀원 소개</li>
-   <li>ERD</li>
+   <li><a href="https://github.com/Daegwang-Cho/Project-LTM/wiki/ERD">ERD</a></li>
    <li>Docs</li>
   </ul>
  </details>
