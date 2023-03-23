@@ -7,3 +7,13 @@
 요즘 감성을 빼고는 문화를 논할 수 없다.<br>
 <br>평범한 사진만 공유하는 소셜 네트워크 서비스가 아닌, 정말. 찐 감성을 공유하는.<br>
 <br>그런 소셜 네트워크 서비스를 만들고 싶었다.
+
+# Member
+
+* 박성현 : FE, BE [Github](https://github.com/scars97)
+
+* 이승훈 : FE, BE [Github](https://github.com/1eeseunghun)
+
+* 한소현 : FE, BE [Github](https://github.com/sohyunHAN)
+
+* **조대광 (조장)** : PM, FE, BE [Github](https://github.com/Daegwang-Cho)
