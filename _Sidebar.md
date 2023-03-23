@@ -5,7 +5,7 @@
    열어보세요~
   </summary>
   <ul>
-   <li><a href="https://github.com/Daegwang-Cho/Project-LTM/wiki/ERD">ERD</a></li>
-   <li>Docs</li>
+   <li>미정</li>
+   <li>미정</li>
   </ul>
  </details>
