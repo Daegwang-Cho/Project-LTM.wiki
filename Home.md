@@ -1,6 +1,17 @@
 
 ![KakaoTalk_20230323_174505321](https://user-images.githubusercontent.com/121784780/227149618-b65979bc-04f1-49fd-b93e-dbbbb74c53bd.png)
 
+***
+
+# 목차
+1. 프로젝트 소개
+2. 역할
+3. 프로젝트 설계 과정
+4. 주요 기능(화면 시연)
+5. 문제 해결 방안
+6. 추후 기능
+
+***
 
 # LTM
 **<h3>Listen To My PlayList</h3>**
