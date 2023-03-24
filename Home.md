@@ -8,6 +8,47 @@
 <br>평범한 사진만 공유하는 소셜 네트워크 서비스가 아닌, 정말. 찐 감성을 공유하는.<br>
 <br>그런 소셜 네트워크 서비스를 만들고 싶었다.
 
+## Introduce
+나만의 플레이리스트를 만들어 공유하는 커뮤니티<br>
+<br>현재 많은 음악 스트리밍 사이트에 플레이리스트 공유기능이 있다<br>
+<br>카톡, 개인 블로그 등에 공유할 수 있다<br>
+<br>하지만 그것을 일일히 찾아야하는 번거로움이 있어<br>
+<br>공유하고자하는 플리를 한눈에 볼 수 있는 서비스를 만듦
+
+***
+
+# 프로젝트 설계 과정
+2023.02.13 ~ 2023.03.23
+
+	1 week - 피그마를 이용한 화면 설계
+
+	2 week - DB 설계
+
+	3,4 week - 기능 구현
+
+	4,5 week - 화면 구현, 디버그
+
+***
+
+## 🛠개발 스택
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MYSQL&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=Gradle&logoColor=white"><br/>
+
+<img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=for-the-badge&logo=Spring Boot&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/Spring Security-6DB33F?style=for-the-badge&logo=Spring Security&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=Thymeleaf&logoColor=white"><br/>
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=CSS3&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white"><br/>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"><br/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=Bootstrap&logoColor=white"><br/>
+
+***
+
 # Member
 
 * [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/scars97) 박성현 : FE, BE 
