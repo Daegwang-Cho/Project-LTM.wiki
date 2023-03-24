@@ -17,6 +17,15 @@
 
 ***
 
+# Member
+
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/scars97) 박성현 : 플레이리스트/ 음악api
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/1eeseunghun) 이승훈 : 게시판/ 전체 기능 보수
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/sohyunHAN) 한소현 : 마이페이지/위시리스트 기능
+* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/Daegwang-Cho) **조대광 (조장) : 로그인/회원가입 전체화면 디테일 수정**
+
+***
+
 # 프로젝트 설계 과정
 2023.02.13 ~ 2023.03.23
 
@@ -47,17 +56,8 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"><br/>
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=Bootstrap&logoColor=white"><br/>
 
+
 ***
-
-# Member
-
-* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/scars97) 박성현 : FE, BE 
-
-* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/1eeseunghun) 이승훈 : FE, BE 
-
-* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/sohyunHAN) 한소현 : FE, BE 
-
-* [<img src="https://user-images.githubusercontent.com/121784780/227198588-b3a24c2f-1ee4-4872-92cf-1d3ef8caef8f.svg" width="15">](https://github.com/Daegwang-Cho) **조대광 (조장) : PM, FE, BE**
 
 # ERD
 ![KakaoTalk_20230323_175516202](https://user-images.githubusercontent.com/121784780/227152029-101d7056-bf40-42f9-b840-41fd3baae708.png)
